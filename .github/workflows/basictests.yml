@@ -2,6 +2,7 @@ name: Test Bash Script
 on:
   push:
     branches:
+      - main
       - bash
 jobs:
   basic-tests:
