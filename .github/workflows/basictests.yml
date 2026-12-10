@@ -2,7 +2,7 @@ name: Test Bash Script
 on:
   push:
     branches:
-      - master
+      - main
 jobs:
   basic-tests:
     runs-on: ubuntu-latest
